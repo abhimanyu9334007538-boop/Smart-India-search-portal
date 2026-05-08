@@ -1,0 +1,1909 @@
+{
+  "services": [
+     {
+    "title": "E-District UP",
+    "desc": "Income, Caste, Domicile certificate online for Uttar Pradesh",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.up.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "UP Bhulekh",
+    "desc": "Check Land Records, Khatauni, and Khasra for UP",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://upbhulekh.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "SSO Rajasthan",
+    "desc": "Single Sign-On for all Rajasthan Govt services & exams",
+    "emoji": "🔑",
+    "cat": "states",
+    "url": "https://sso.rajasthan.gov.in/",
+    "badge": "Rajasthan"
+  },
+  {
+    "title": "E-Mitra Rajasthan",
+    "desc": "Citizen services, utility bills, and application portal",
+    "emoji": "💻",
+    "cat": "states",
+    "url": "https://emitra.rajasthan.gov.in/",
+    "badge": "Rajasthan"
+  },
+  {
+    "title": "Aaple Sarkar (Maha)",
+    "desc": "Maharashtra Right to Public Services portal",
+    "emoji": "🏛️",
+    "cat": "states",
+    "url": "https://aaplesarkar.mahaonline.gov.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "MahaDBT",
+    "desc": "Direct Benefit Transfer and Scholarship Portal Maharashtra",
+    "emoji": "💸",
+    "cat": "states",
+    "url": "https://mahadbt.maharashtra.gov.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "MP Bhulekh",
+    "desc": "Madhya Pradesh Land Records and Khasra online",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://mpbhulekh.gov.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "ESB MP (Vyapam)",
+    "desc": "Employee Selection Board Madhya Pradesh forms and admit cards",
+    "emoji": "📝",
+    "cat": "states",
+    "url": "https://esb.mp.gov.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "E-District Delhi",
+    "desc": "Revenue Dept services, certificates, and pensions Delhi",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.delhigovt.nic.in/",
+    "badge": "Delhi"
+  },
+  {
+    "title": "Saral Haryana",
+    "desc": "Antyodaya Saral Portal for all Haryana Govt Schemes",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "https://saralharyana.gov.in/",
+    "badge": "Haryana"
+  },
+  {
+    "title": "Parivar Pehchan Patra",
+    "desc": "Haryana Family ID registration and updates",
+    "emoji": "👨‍👩‍👦",
+    "cat": "states",
+    "url": "https://meraparivar.haryana.gov.in/",
+    "badge": "Haryana"
+  },
+  {
+    "title": "E-District WB",
+    "desc": "West Bengal E-District portal for certificates",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.wb.gov.in/",
+    "badge": "WB"
+  },
+  {
+    "title": "Banglarbhumi",
+    "desc": "West Bengal Land & Land Reforms records",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://banglarbhumi.gov.in/",
+    "badge": "WB"
+  },
+  {
+    "title": "Jharbhoomi",
+    "desc": "Jharkhand Land Records, Register-II, and Lagan",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://jharbhoomi.jharkhand.gov.in/",
+    "badge": "Jharkhand"
+  },
+  {
+    "title": "MeeSeva",
+    "desc": "Citizen services portal for Andhra Pradesh & Telangana",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "https://ap.meeseva.gov.in/",
+    "badge": "AP/TS"
+  },
+  {
+    "title": "Seva Sindhu",
+    "desc": "Karnataka Government citizen services online",
+    "emoji": "💻",
+    "cat": "states",
+    "url": "https://sevasindhu.karnataka.gov.in/",
+    "badge": "Karnataka"
+  },
+  {
+    "title": "IBPS",
+    "desc": "Institute of Banking Personnel Selection - Bank Jobs",
+    "emoji": "🏦",
+    "cat": "education",
+    "url": "https://www.ibps.in/",
+    "badge": "Central"
+  },
+  {
+    "title": "CTET",
+    "desc": "Central Teacher Eligibility Test forms and results",
+    "emoji": "👨‍🏫",
+    "cat": "education",
+    "url": "https://ctet.nic.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "UGC NET",
+    "desc": "National Eligibility Test application portal",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://ugcnet.nta.nic.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "FreeJobAlert",
+    "desc": "Latest notifications for all India Govt Jobs",
+    "emoji": "🔔",
+    "cat": "all",
+    "url": "https://www.freejobalert.com/",
+    "badge": "Jobs"
+  },
+  {
+    "title": "India Post",
+    "desc": "Track consignments, speed post, and post office schemes",
+    "emoji": "📮",
+    "cat": "all",
+    "url": "https://www.indiapost.gov.in/",
+    "badge": "Official"
+  },
+  {
+    "title": "GST Portal",
+    "desc": "Goods and Services Tax login and returns filing",
+    "emoji": "📊",
+    "cat": "tax",
+    "url": "https://www.gst.gov.in/",
+    "badge": "Tax"
+  },
+  {
+    "title": "GeM Portal",
+    "desc": "Government e-Marketplace for vendor registration",
+    "emoji": "🛒",
+    "cat": "business",
+    "url": "https://gem.gov.in/",
+    "badge": "Business"
+  },
+  {
+    "title": "Startup India",
+    "desc": "Registration and recognition for new startups",
+    "emoji": "🚀",
+    "cat": "business",
+    "url": "https://www.startupindia.gov.in/",
+    "badge": "Business"
+  },
+  {
+    "title": "Stand-Up India",
+    "desc": "Bank loans for SC/ST and Women entrepreneurs",
+    "emoji": "🤝",
+    "cat": "finance",
+    "url": "https://www.standupmitra.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "Mudra Yojana",
+    "desc": "PMMY - Shishu, Kishore, Tarun business loans",
+    "emoji": "🪙",
+    "cat": "finance",
+    "url": "https://www.mudra.org.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "ABHA Health ID",
+    "desc": "Create Ayushman Bharat Health Account number",
+    "emoji": "🫀",
+    "cat": "health",
+    "url": "https://abha.abdm.gov.in/",
+    "badge": "Health"
+  },
+  {
+    "title": "CoWIN",
+    "desc": "Vaccination certificate download and booking",
+    "emoji": "💉",
+    "cat": "health",
+    "url": "https://www.cowin.gov.in/",
+    "badge": "Health"
+  },
+  {
+    "title": "UDISE Plus",
+    "desc": "Unified District Information System for Education",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://udiseplus.gov.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "Swayam Portal",
+    "desc": "Free online courses and certifications by Govt of India",
+    "emoji": "💻",
+    "cat": "education",
+    "url": "https://swayam.gov.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "NIOS",
+    "desc": "National Institute of Open Schooling admissions",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://www.nios.ac.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "CBSE",
+    "desc": "Central Board of Secondary Education results & duplicate marksheet",
+    "emoji": "📖",
+    "cat": "education",
+    "url": "https://www.cbse.gov.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "UPMSP (UP Board)",
+    "desc": "Uttar Pradesh Madhyamik Shiksha Parishad results",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://upmsp.edu.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "LIC India Online",
+    "desc": "Pay LIC premium online and download receipts",
+    "emoji": "☂️",
+    "cat": "finance",
+    "url": "https://licindia.in/",
+    "badge": "Insurance"
+  },
+  {
+    "title": "ESIC",
+    "desc": "Employees' State Insurance Corporation portal",
+    "emoji": "🏥",
+    "cat": "health",
+    "url": "https://www.esic.in/",
+    "badge": "Health"
+  },
+  {
+    "title": "E-Gram Swaraj",
+    "desc": "Panchayat profiling and accounting portal",
+    "emoji": "🏘️",
+    "cat": "states",
+    "url": "https://egramswaraj.gov.in/",
+    "badge": "Portal"
+  },
+  {
+    "title": "NREGA",
+    "desc": "MGNREGA Job card list, details, and wages status",
+    "emoji": "⛏️",
+    "cat": "finance",
+    "url": "https://nrega.nic.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "Sukanya Samriddhi Yojana",
+    "desc": "Information on girl child savings scheme",
+    "emoji": "👧",
+    "cat": "finance",
+    "url": "https://www.nsiindia.gov.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "Kisan Suvidha",
+    "desc": "Dashboard for all farmer related schemes and weather",
+    "emoji": "🚜",
+    "cat": "finance",
+    "url": "https://kisansuvidha.gov.in/",
+    "badge": "Agriculture"
+  },
+  {
+    "title": "Enam (e-NAM)",
+    "desc": "National Agriculture Market for farmers and traders",
+    "emoji": "🌾",
+    "cat": "business",
+    "url": "https://www.enam.gov.in/",
+    "badge": "Agriculture"
+  },
+  {
+    "title": "Soil Health Card",
+    "desc": "Print and check Soil Health Card details",
+    "emoji": "🌱",
+    "cat": "health",
+    "url": "https://soilhealth.dac.gov.in/",
+    "badge": "Agriculture"
+  },
+  {
+    "title": "India Code",
+    "desc": "Digital repository of all Central and State Acts",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "https://www.indiacode.nic.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "National Consumer Helpline",
+    "desc": "File online consumer complaints (INGRAM)",
+    "emoji": "🛒",
+    "cat": "legal",
+    "url": "https://consumerhelpline.gov.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "Cyber Crime Portal",
+    "desc": "Report cyber crime and financial frauds online",
+    "emoji": "🛡️",
+    "cat": "legal",
+    "url": "https://cybercrime.gov.in/",
+    "badge": "Police"
+  },
+  {
+    "title": "RedBus",
+    "desc": "Online bus ticket booking",
+    "emoji": "🚌",
+    "cat": "travel",
+    "url": "https://www.redbus.in/",
+    "badge": "Travel"
+  },
+  {
+    "title": "MakeMyTrip",
+    "desc": "Flight, hotel, and train booking portal",
+    "emoji": "✈️",
+    "cat": "travel",
+    "url": "https://www.makemytrip.com/",
+    "badge": "Travel"
+  },
+  {
+    "title": "AirSewa",
+    "desc": "Aviation grievances and flight information",
+    "emoji": "🛫",
+    "cat": "travel",
+    "url": "https://airsewa.civilaviation.gov.in/",
+    "badge": "Travel"
+  },
+  {
+    "title": "SpiceMoney B2B",
+    "desc": "AePS, Money Transfer and Recharges portal",
+    "emoji": "💳",
+    "cat": "business",
+    "url": "https://b2b.spicemoney.com/",
+    "badge": "B2B"
+  },
+  {
+    "title": "PayNearby",
+    "desc": "Banking and digital services for retailers",
+    "emoji": "📱",
+    "cat": "business",
+    "url": "https://paynearby.in/",
+    "badge": "B2B"
+  },
+  {
+    "title": "Fino Payment Bank",
+    "desc": "Merchant login for banking services",
+    "emoji": "🏦",
+    "cat": "business",
+    "url": "https://partner.finopaymentbank.in/",
+    "badge": "B2B"
+  },
+  {
+    "title": "Digital Gujarat",
+    "desc": "Gujarat Govt scholarships, services, and certificates",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://www.digitalgujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "AnyROR Gujarat",
+    "desc": "Gujarat Land Records 7/12 & 8A online",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://anyror.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "OJAS Gujarat",
+    "desc": "Online Job Application System for Gujarat Govt Jobs",
+    "emoji": "💼",
+    "cat": "states",
+    "url": "https://ojas.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "GSEB",
+    "desc": "Gujarat Secondary and Higher Secondary Education Board",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://www.gseb.org/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "GSSSB",
+    "desc": "Gujarat Subordinate Service Selection Board",
+    "emoji": "📝",
+    "cat": "states",
+    "url": "https://gsssb.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "GPSC",
+    "desc": "Gujarat Public Service Commission portal",
+    "emoji": "🏛️",
+    "cat": "states",
+    "url": "https://gpsc.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "Ikhedut",
+    "desc": "Gujarat Farmer portal for subsidies and schemes",
+    "emoji": "🚜",
+    "cat": "states",
+    "url": "https://ikhedut.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "E-Nagar Gujarat",
+    "desc": "Urban development and municipality services Gujarat",
+    "emoji": "🏙️",
+    "cat": "states",
+    "url": "https://enagar.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "Gujarat Police e-FIR",
+    "desc": "File missing report and citizen portal Gujarat Police",
+    "emoji": "🚔",
+    "cat": "legal",
+    "url": "https://gujhome.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "Cot Gujarat (Commercial Tax)",
+    "desc": "Commercial tax and professional tax Gujarat",
+    "emoji": "📊",
+    "cat": "tax",
+    "url": "https://commercialtax.gujarat.gov.in/",
+    "badge": "Gujarat"
+  },
+  {
+    "title": "E-Sewa Punjab",
+    "desc": "Connect Punjab citizen services online portal",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://esewa.punjab.gov.in/",
+    "badge": "Punjab"
+  },
+  {
+    "title": "Jamabandi Punjab",
+    "desc": "Punjab Land Records, Fard, and Mutation",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://jamabandi.punjab.gov.in/",
+    "badge": "Punjab"
+  },
+  {
+    "title": "PSEB",
+    "desc": "Punjab School Education Board results and forms",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://www.pseb.ac.in/",
+    "badge": "Punjab"
+  },
+  {
+    "title": "Join Indian Army",
+    "desc": "Agniveer, JCO, and Officer entry online applications",
+    "emoji": "🪖",
+    "cat": "education",
+    "url": "https://joinindianarmy.nic.in/",
+    "badge": "Defence"
+  },
+  {
+    "title": "Join Indian Navy",
+    "desc": "Agniveer MR/SSR and Officer recruitments",
+    "emoji": "⚓",
+    "cat": "education",
+    "url": "https://www.joinindiannavy.gov.in/",
+    "badge": "Defence"
+  },
+  {
+    "title": "IAF Agnipath Vayu",
+    "desc": "Indian Air Force Agniveer Vayu intake forms",
+    "emoji": "✈️",
+    "cat": "education",
+    "url": "https://agnipathvayu.cdac.in/",
+    "badge": "Defence"
+  },
+  {
+    "title": "CRPF Recruitment",
+    "desc": "Central Reserve Police Force jobs and admit cards",
+    "emoji": "🛡️",
+    "cat": "states",
+    "url": "https://rect.crpf.gov.in/",
+    "badge": "Forces"
+  },
+  {
+    "title": "BSF Recruitment",
+    "desc": "Border Security Force online application portal",
+    "emoji": "🏜️",
+    "cat": "states",
+    "url": "https://rectt.bsf.gov.in/",
+    "badge": "Forces"
+  },
+  {
+    "title": "CISF Recruitment",
+    "desc": "Central Industrial Security Force forms and results",
+    "emoji": "🏭",
+    "cat": "states",
+    "url": "https://cisfrectt.cisf.gov.in/",
+    "badge": "Forces"
+  },
+  {
+    "title": "ITBP Recruitment",
+    "desc": "Indo-Tibetan Border Police recruitment portal",
+    "emoji": "🏔️",
+    "cat": "states",
+    "url": "https://recruitment.itbpolice.nic.in/",
+    "badge": "Forces"
+  },
+  {
+    "title": "SSB Recruitment",
+    "desc": "Sashastra Seema Bal online application system",
+    "emoji": "⚔️",
+    "cat": "states",
+    "url": "http://www.ssbrectt.gov.in/",
+    "badge": "Forces"
+  },
+  {
+    "title": "Indian Coast Guard",
+    "desc": "Navik (GD/DB) and Yantrik online applications",
+    "emoji": "🚤",
+    "cat": "education",
+    "url": "https://joinindiancoastguard.cdac.in/",
+    "badge": "Defence"
+  },
+  {
+    "title": "NTA CUET UG",
+    "desc": "Common University Entrance Test for Undergraduates",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://cuet.samarth.ac.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "NTA CUET PG",
+    "desc": "Common University Entrance Test for Postgraduates",
+    "emoji": "🏛️",
+    "cat": "education",
+    "url": "https://cuet.nta.nic.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "NTA NEET UG",
+    "desc": "National Eligibility cum Entrance Test for Medical",
+    "emoji": "🩺",
+    "cat": "education",
+    "url": "https://neet.nta.nic.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "NTA JEE Main",
+    "desc": "Joint Entrance Examination for Engineering",
+    "emoji": "📐",
+    "cat": "education",
+    "url": "https://jeemain.nta.nic.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "Patliputra University (PPU)",
+    "desc": "PPU Patna UG/PG admission and exam forms",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "http://www.ppup.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "Magadh University (MU)",
+    "desc": "MU Bodhgaya results, admission, and updates",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://magadhuniversity.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "LNMU Darbhanga",
+    "desc": "Lalit Narayan Mithila University admissions",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://lnmu.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "VKSU Ara",
+    "desc": "Veer Kunwar Singh University examination portal",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://vksu.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "BRABU Muzaffarpur",
+    "desc": "Babasaheb Bhimrao Ambedkar Bihar University",
+    "emoji": "🏛️",
+    "cat": "education",
+    "url": "https://www.brabu.net/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "TMBU Bhagalpur",
+    "desc": "Tilka Manjhi Bhagalpur University forms",
+    "emoji": "📖",
+    "cat": "education",
+    "url": "http://tmbuniv.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "Munger University",
+    "desc": "Munger University online admission and results",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://www.mungeruniversity.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "Purnea University",
+    "desc": "Purnea University UG/PG forms and notices",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://www.purneauniversity.ac.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "CSJMU Kanpur",
+    "desc": "Chhatrapati Shahu Ji Maharaj University admissions",
+    "emoji": "🏛️",
+    "cat": "education",
+    "url": "https://csjmu.ac.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Lucknow University (LU)",
+    "desc": "University of Lucknow entrance and results",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://www.lkouniv.ac.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Allahabad University",
+    "desc": "Central University of Allahabad admissions (CUET)",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://www.allduniv.ac.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "BHU Online",
+    "desc": "Banaras Hindu University entrance exam portal",
+    "emoji": "🕉️",
+    "cat": "education",
+    "url": "http://bhuonline.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Delhi University (DU)",
+    "desc": "DU CSAS portal for UG and PG admissions",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://admission.uod.ac.in/",
+    "badge": "Delhi"
+  },
+  {
+    "title": "AKTU (UPTU)",
+    "desc": "Dr. A.P.J. Abdul Kalam Technical University ERP",
+    "emoji": "💻",
+    "cat": "education",
+    "url": "https://aktu.ac.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "RGPV Bhopal",
+    "desc": "Rajiv Gandhi Proudyogiki Vishwavidyalaya portals",
+    "emoji": "⚙️",
+    "cat": "education",
+    "url": "https://www.rgpv.ac.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "SPPU Pune",
+    "desc": "Savitribai Phule Pune University student portal",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "http://www.unipune.ac.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "Mumbai University",
+    "desc": "MU digital portal for enrollment and results",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://mu.ac.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "Rajasthan University",
+    "desc": "Uniraj exam forms, admit cards, and results",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://www.uniraj.ac.in/",
+    "badge": "Rajasthan"
+  },
+  {
+    "title": "PM SVANidhi",
+    "desc": "Street vendor loan application scheme",
+    "emoji": "🛒",
+    "cat": "finance",
+    "url": "https://pmsvanidhi.mohua.gov.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "PMFBY (Fasal Bima)",
+    "desc": "Pradhan Mantri Fasal Bima Yojana crop insurance",
+    "emoji": "🌾",
+    "cat": "finance",
+    "url": "https://pmfby.gov.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "NPS CRA (Protean)",
+    "desc": "National Pension System login and registration",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://cra-nsdl.com/CRA/",
+    "badge": "Finance"
+  },
+  {
+    "title": "Atal Pension Yojana",
+    "desc": "APY e-PRAN download and statement check",
+    "emoji": "👵",
+    "cat": "finance",
+    "url": "https://npslite-nsdl.com/CRAlite/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "UTI PSA Portal",
+    "desc": "UTIITSL PSA login for PAN Card agents",
+    "emoji": "💳",
+    "cat": "business",
+    "url": "https://www.psaonline.utiitsl.com/",
+    "badge": "B2B"
+  },
+  {
+    "title": "CSC UTIITSL",
+    "desc": "Digital Seva PAN card portal through UTI",
+    "emoji": "🌐",
+    "cat": "business",
+    "url": "https://www.csc.utiitsl.com/",
+    "badge": "CSC"
+  },
+  {
+    "title": "Rapipay B2B",
+    "desc": "Agent login for AePS and DMT services",
+    "emoji": "📱",
+    "cat": "business",
+    "url": "https://agent.rapipay.com/",
+    "badge": "B2B"
+  },
+  {
+    "title": "Ezeepay",
+    "desc": "Retailer login for banking and utility services",
+    "emoji": "💰",
+    "cat": "business",
+    "url": "https://www.ezeepay.app/",
+    "badge": "B2B"
+  },
+  {
+    "title": "RNFI Relipay",
+    "desc": "Relipay agent login for AePS and micro ATM",
+    "emoji": "💳",
+    "cat": "business",
+    "url": "https://rnfi.in/",
+    "badge": "B2B"
+  },
+  {
+    "title": "Novopay",
+    "desc": "Retailer portal for domestic money transfer",
+    "emoji": "💸",
+    "cat": "business",
+    "url": "https://retailer.novopay.in/",
+    "badge": "B2B"
+  },
+  {
+    "title": "SBI Collect",
+    "desc": "State Bank Collect for university and school fees",
+    "emoji": "🏫",
+    "cat": "finance",
+    "url": "https://www.onlinesbi.sbi/sbicollect/",
+    "badge": "Payment"
+  },
+  {
+    "title": "CIBIL Score",
+    "desc": "Check TransUnion CIBIL credit score online",
+    "emoji": "📊",
+    "cat": "finance",
+    "url": "https://www.cibil.com/",
+    "badge": "Finance"
+  },
+  {
+    "title": "Experian Credit Report",
+    "desc": "Free credit score check from Experian",
+    "emoji": "📈",
+    "cat": "finance",
+    "url": "https://www.experian.in/",
+    "badge": "Finance"
+  },
+  {
+    "title": "Bhuvan Aadhaar",
+    "desc": "Locate nearest Aadhaar Seva Kendra on map",
+    "emoji": "📍",
+    "cat": "identity",
+    "url": "https://bhuvan.nrsc.gov.in/aadhaar/",
+    "badge": "Official"
+  },
+  {
+    "title": "CEO Bihar",
+    "desc": "Chief Electoral Officer Bihar voter list download",
+    "emoji": "🗳️",
+    "cat": "states",
+    "url": "https://ceobihar.nic.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "CEO UP",
+    "desc": "Chief Electoral Officer Uttar Pradesh",
+    "emoji": "🗳️",
+    "cat": "states",
+    "url": "https://ceouttarpradesh.nic.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "CEO MP",
+    "desc": "Chief Electoral Officer Madhya Pradesh",
+    "emoji": "🗳️",
+    "cat": "states",
+    "url": "https://ceomadhyapradesh.nic.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "CEO Rajasthan",
+    "desc": "Chief Electoral Officer Rajasthan electoral roll",
+    "emoji": "🗳️",
+    "cat": "states",
+    "url": "https://ceorajasthan.nic.in/",
+    "badge": "Rajasthan"
+  },
+  {
+    "title": "Patna High Court",
+    "desc": "Case status and causelist of High Court of Judicature at Patna",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "http://patnahighcourt.gov.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "Allahabad High Court",
+    "desc": "Case status and orders of Allahabad High Court",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "https://www.allahabadhighcourt.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "Supreme Court of India",
+    "desc": "Display board, case status, and daily orders",
+    "emoji": "🏛️",
+    "cat": "legal",
+    "url": "https://main.sci.gov.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "E-Daakhil",
+    "desc": "E-filing of consumer complaints to NCDRC",
+    "emoji": "📄",
+    "cat": "legal",
+    "url": "https://edaakhil.nic.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "NHRC",
+    "desc": "National Human Rights Commission complaint portal",
+    "emoji": "🛡️",
+    "cat": "legal",
+    "url": "https://hrcnet.nic.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "MyGov India",
+    "desc": "Citizen engagement platform of Govt of India",
+    "emoji": "🇮🇳",
+    "cat": "all",
+    "url": "https://www.mygov.in/",
+    "badge": "Central"
+  },
+  {
+    "title": "PMO Grievance",
+    "desc": "Write to the Prime Minister's Office India",
+    "emoji": "✍️",
+    "cat": "legal",
+    "url": "https://pmopg.gov.in/",
+    "badge": "Grievance"
+  },
+  {
+    "title": "E-Challan UP Traffic",
+    "desc": "Check and pay UP Police traffic challans",
+    "emoji": "🚦",
+    "cat": "states",
+    "url": "https://traffic.uppolice.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "IHMCL FASTag",
+    "desc": "NHAI FASTag retail portal and toll recharges",
+    "emoji": "🛣️",
+    "cat": "transport",
+    "url": "https://ihmcl.co.in/",
+    "badge": "Transport"
+  },
+  {
+    "title": "Bhumijankari Bihar",
+    "desc": "IGRS Bihar property registration and MVR",
+    "emoji": "🏠",
+    "cat": "states",
+    "url": "http://bhumijankari.bihar.gov.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "IGRS UP",
+    "desc": "Stamp and Registration Department Uttar Pradesh",
+    "emoji": "🖋️",
+    "cat": "states",
+    "url": "https://igrsup.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Sampada MP",
+    "desc": "IGRS Madhya Pradesh e-registration system",
+    "emoji": "📑",
+    "cat": "states",
+    "url": "https://www.mpigr.gov.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "E-Panjiyan Rajasthan",
+    "desc": "Registration and Stamps Department Rajasthan",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://igrs.rajasthan.gov.in/",
+    "badge": "Rajasthan"
+  },
+  {
+    "title": "SHCIL E-Stamp",
+    "desc": "Stock Holding Corporation e-Stamping portal",
+    "emoji": "🖨️",
+    "cat": "business",
+    "url": "https://www.shcilestamp.com/",
+    "badge": "Legal"
+  },
+  {
+    "title": "J&K E-Services",
+    "desc": "Jammu & Kashmir citizen services and certificates",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "https://eunnat.jk.gov.in/",
+    "badge": "J&K"
+  },
+  {
+    "title": "JKBOSE",
+    "desc": "J&K Board of School Education results",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://jkbose.nic.in/",
+    "badge": "J&K"
+  },
+  {
+    "title": "Goa Online",
+    "desc": "Goa state e-District and citizen services",
+    "emoji": "🌴",
+    "cat": "states",
+    "url": "https://goaonline.gov.in/",
+    "badge": "Goa"
+  },
+  {
+    "title": "Tripura E-District",
+    "desc": "Tripura online certificates and revenue services",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.tripura.gov.in/",
+    "badge": "Tripura"
+  },
+  {
+    "title": "Arunachal E-Services",
+    "desc": "Arunachal Pradesh state portal",
+    "emoji": "🏔️",
+    "cat": "states",
+    "url": "https://eservice.arunachal.gov.in/",
+    "badge": "Arunachal"
+  },
+  {
+    "title": "Meghalaya E-District",
+    "desc": "Meghalaya state citizen services portal",
+    "emoji": "☁️",
+    "cat": "states",
+    "url": "https://megedistrict.gov.in/",
+    "badge": "Meghalaya"
+  },
+  {
+    "title": "Mizoram E-District",
+    "desc": "Mizoram state portal for certificates",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "https://edistrict.mizoram.gov.in/",
+    "badge": "Mizoram"
+  },
+  {
+    "title": "Nagaland E-District",
+    "desc": "Nagaland digital services portal",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.nagaland.gov.in/",
+    "badge": "Nagaland"
+  },
+  {
+    "title": "Sikkim E-Services",
+    "desc": "Sikkim single window citizen portal",
+    "emoji": "🏔️",
+    "cat": "states",
+    "url": "https://www.sikkim.gov.in/",
+    "badge": "Sikkim"
+  },
+  {
+    "title": "Manipur E-Pramaan",
+    "desc": "Manipur state e-District services",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "https://eservicesmanipur.gov.in/",
+    "badge": "Manipur"
+  },
+  {
+    "title": "E-Tender CPPP",
+    "desc": "Central Public Procurement Portal for e-tenders",
+    "emoji": "🏗️",
+    "cat": "business",
+    "url": "https://eprocure.gov.in/",
+    "badge": "Tender"
+  },
+  {
+    "title": "Ujjwala Yojana",
+    "desc": "PMUY free gas connection application",
+    "emoji": "🔥",
+    "cat": "finance",
+    "url": "https://www.pmuy.gov.in/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "Kisan Credit Card (KCC)",
+    "desc": "Bank portal guidelines for KCC loans",
+    "emoji": "💳",
+    "cat": "finance",
+    "url": "https://agricoop.nic.in/",
+    "badge": "Agriculture"
+  },
+  {
+    "title": "Beti Bachao Beti Padhao",
+    "desc": "Women and Child Development schemes info",
+    "emoji": "👧",
+    "cat": "finance",
+    "url": "https://wcd.nic.in/bbbp-schemes",
+    "badge": "Scheme"
+  },
+  {
+    "title": "SWAYAM NPTEL",
+    "desc": "Online engineering and science courses",
+    "emoji": "💻",
+    "cat": "education",
+    "url": "https://nptel.ac.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "IRCTC CSC Portal",
+    "desc": "IRCTC login for CSC VLE train ticket booking",
+    "emoji": "🚆",
+    "cat": "travel",
+    "url": "https://trainbooking.csccloud.in/",
+    "badge": "CSC"
+  },
+  {
+    "title": "Parivahan Dealer Point",
+    "desc": "Vehicle registration for automobile dealers",
+    "emoji": "🚗",
+    "cat": "transport",
+    "url": "https://vahan.parivahan.gov.in/vahan/vahan/ui/login/login.xhtml",
+    "badge": "B2B"
+  },
+  {
+    "title": "NIELIT (CCC/O Level)",
+    "desc": "Online student portal for CCC, O-Level forms and admit cards",
+    "emoji": "💻",
+    "cat": "education",
+    "url": "https://student.nielit.gov.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "NCVT MIS",
+    "desc": "ITI result, trainee verification, and e-certification",
+    "emoji": "🛠️",
+    "cat": "education",
+    "url": "https://www.ncvtmis.gov.in/",
+    "badge": "ITI"
+  },
+  {
+    "title": "Apprenticeship India",
+    "desc": "NAPS portal for ITI/Diploma apprenticeship registration",
+    "emoji": "⚙️",
+    "cat": "education",
+    "url": "https://www.apprenticeshipindia.gov.in/",
+    "badge": "Skilling"
+  },
+  {
+    "title": "Skill India Digital",
+    "desc": "PMKVY and national skill development courses",
+    "emoji": "🎯",
+    "cat": "education",
+    "url": "https://www.skillindiadigital.gov.in/",
+    "badge": "Skilling"
+  },
+  {
+    "title": "Sanchar Saathi (CEIR)",
+    "desc": "Block stolen/lost mobile phones and track IMEI",
+    "emoji": "📱",
+    "cat": "utility",
+    "url": "https://www.ceir.gov.in/",
+    "badge": "Telecom"
+  },
+  {
+    "title": "TAFCOP Portal",
+    "desc": "Check how many SIM cards are active on your Aadhaar",
+    "emoji": "📞",
+    "cat": "utility",
+    "url": "https://tafcop.sancharsaathi.gov.in/",
+    "badge": "Telecom"
+  },
+  {
+    "title": "NBPDCL Bihar",
+    "desc": "North Bihar Power Distribution electric bill pay",
+    "emoji": "💡",
+    "cat": "states",
+    "url": "https://nbpdcl.co.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "SBPDCL Bihar",
+    "desc": "South Bihar Power Distribution electric bill pay",
+    "emoji": "💡",
+    "cat": "states",
+    "url": "https://sbpdcl.co.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "UPPCL Urban",
+    "desc": "Uttar Pradesh Power Corporation urban bill payment",
+    "emoji": "💡",
+    "cat": "states",
+    "url": "https://www.uppclonline.com/",
+    "badge": "UP"
+  },
+  {
+    "title": "UPPCL mPower (Rural)",
+    "desc": "UP Rural electricity bill check and payment",
+    "emoji": "⚡",
+    "cat": "states",
+    "url": "https://uppcl.mpower.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Mahadiscom (MSEDCL)",
+    "desc": "Maharashtra electricity bill payment portal",
+    "emoji": "🔌",
+    "cat": "states",
+    "url": "https://wss.mahadiscom.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "TNEB TANGEDCO",
+    "desc": "Tamil Nadu generation and distribution bill pay",
+    "emoji": "💡",
+    "cat": "states",
+    "url": "https://www.tnebnet.org/",
+    "badge": "Tamil Nadu"
+  },
+  {
+    "title": "BESCOM Karnataka",
+    "desc": "Bangalore Electricity Supply Company services",
+    "emoji": "⚡",
+    "cat": "states",
+    "url": "https://bescom.karnataka.gov.in/",
+    "badge": "Karnataka"
+  },
+  {
+    "title": "PSPCL Punjab",
+    "desc": "Punjab State Power Corporation Limited",
+    "emoji": "💡",
+    "cat": "states",
+    "url": "https://pspcl.in/",
+    "badge": "Punjab"
+  },
+  {
+    "title": "KVIC PMEGP",
+    "desc": "Prime Minister Employment Generation Programme loan",
+    "emoji": "🏭",
+    "cat": "finance",
+    "url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "badge": "Business"
+  },
+  {
+    "title": "MSME Samadhaan",
+    "desc": "Delayed payment monitoring system for MSMEs",
+    "emoji": "📉",
+    "cat": "business",
+    "url": "https://samadhaan.msme.gov.in/",
+    "badge": "Business"
+  },
+  {
+    "title": "MCA21 Portal",
+    "desc": "Ministry of Corporate Affairs company registration",
+    "emoji": "🏢",
+    "cat": "business",
+    "url": "https://www.mca.gov.in/",
+    "badge": "Central"
+  },
+  {
+    "title": "EPFO Employer Portal",
+    "desc": "EPF ECR filing and employer login",
+    "emoji": "💼",
+    "cat": "finance",
+    "url": "https://unifiedportal-emp.epfindia.gov.in/",
+    "badge": "Finance"
+  },
+  {
+    "title": "TIN NSDL (TAN)",
+    "desc": "Apply for TAN online and TDS return forms",
+    "emoji": "🧾",
+    "cat": "tax",
+    "url": "https://www.tin-nsdl.com/",
+    "badge": "Tax"
+  },
+  {
+    "title": "DGFT",
+    "desc": "Directorate General of Foreign Trade (Import/Export Code)",
+    "emoji": "🚢",
+    "cat": "business",
+    "url": "https://www.dgft.gov.in/",
+    "badge": "Business"
+  },
+  {
+    "title": "e-Sanjeevani OPD",
+    "desc": "National Teleconsultation Service (Online Doctor)",
+    "emoji": "👨‍⚕️",
+    "cat": "health",
+    "url": "https://esanjeevaniopd.in/",
+    "badge": "Health"
+  },
+  {
+    "title": "NTES Train Status",
+    "desc": "National Train Enquiry System (Live running status)",
+    "emoji": "🚆",
+    "cat": "travel",
+    "url": "https://enquiry.indianrail.gov.in/",
+    "badge": "Travel"
+  },
+  {
+    "title": "UTS Unreserved Ticket",
+    "desc": "Online unreserved train ticketing system",
+    "emoji": "🎫",
+    "cat": "travel",
+    "url": "https://www.utsonmobile.indianrail.gov.in/",
+    "badge": "Travel"
+  },
+  {
+    "title": "Virtual Courts",
+    "desc": "Pay online E-Challans through E-Courts portal",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "https://vcourts.gov.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "UP Police CCTNS",
+    "desc": "UP Police character certificate and e-FIR",
+    "emoji": "🛡️",
+    "cat": "legal",
+    "url": "https://cctnsup.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "Aadhaar PVC Print",
+    "desc": "Order plastic PVC Aadhaar card directly from UIDAI",
+    "emoji": "🪪",
+    "cat": "identity",
+    "url": "https://myaadhaar.uidai.gov.in/genricPVC",
+    "badge": "Official"
+  },
+  {
+    "title": "NPCI Aadhaar Seeding",
+    "desc": "Check bank account mapping for DBT status",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://citizen.npci.org.in/",
+    "badge": "Bank"
+  },
+  {
+    "title": "CISCE Board",
+    "desc": "ICSE and ISC school board examination portal",
+    "emoji": "📖",
+    "cat": "education",
+    "url": "https://cisce.org/",
+    "badge": "Education"
+  },
+  {
+    "title": "NVS Admissions",
+    "desc": "Navodaya Vidyalaya Class 6th and 9th admission forms",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://navodaya.gov.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "KVS Admissions",
+    "desc": "Kendriya Vidyalaya Sangathan online admission",
+    "emoji": "🎒",
+    "cat": "education",
+    "url": "https://kvsangathan.nic.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "AISSEE (Sainik School)",
+    "desc": "All India Sainik School Entrance Exam",
+    "emoji": "🪖",
+    "cat": "education",
+    "url": "https://exams.nta.ac.in/AISSEE/",
+    "badge": "Exams"
+  },
+  {
+    "title": "UP Scholarship",
+    "desc": "Uttar Pradesh Pre and Post Matric Scholarship",
+    "emoji": "💸",
+    "cat": "education",
+    "url": "https://scholarship.up.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "PMS Online Bihar",
+    "desc": "Bihar Post Matric Scholarship Portal",
+    "emoji": "💸",
+    "cat": "education",
+    "url": "https://pmsonline.bih.nic.in/",
+    "badge": "Bihar"
+  },
+  {
+    "title": "MPTAAS MP",
+    "desc": "Madhya Pradesh Tribal Affairs Automation System",
+    "emoji": "💸",
+    "cat": "states",
+    "url": "https://www.tribal.mp.gov.in/MPTAAS/",
+    "badge": "MP"
+  },
+  {
+    "title": "E-Kalyan Jharkhand",
+    "desc": "Jharkhand Pre/Post Matric Scholarship Portal",
+    "emoji": "💸",
+    "cat": "education",
+    "url": "https://ekalyan.cgg.gov.in/",
+    "badge": "Jharkhand"
+  },
+  {
+    "title": "Vidyalakshmi Portal",
+    "desc": "Education loan portal for college students",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://www.vidyalakshmi.co.in/",
+    "badge": "Finance"
+  },
+  {
+    "title": "UP RERA",
+    "desc": "Real Estate Regulatory Authority Uttar Pradesh",
+    "emoji": "🏢",
+    "cat": "states",
+    "url": "https://www.up-rera.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "MahaRERA",
+    "desc": "Maharashtra Real Estate Regulatory Authority",
+    "emoji": "🏢",
+    "cat": "states",
+    "url": "https://maharera.mahaonline.gov.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "Swachh Bharat Gramin",
+    "desc": "Apply online for Free Toilet construction scheme",
+    "emoji": "🚽",
+    "cat": "finance",
+    "url": "https://sbm.gov.in/sbmphase2/",
+    "badge": "Scheme"
+  },
+  {
+    "title": "PFMS",
+    "desc": "Public Financial Management System to track DBT",
+    "emoji": "💰",
+    "cat": "finance",
+    "url": "https://pfms.nic.in/",
+    "badge": "Finance"
+  },
+  {
+    "title": "India Typing",
+    "desc": "Hindi typing test (Kruti Dev/Mangal) for exams",
+    "emoji": "⌨️",
+    "cat": "tools",
+    "url": "https://www.indiatyping.com/",
+    "badge": "Tool"
+  },
+  {
+    "title": "Easy Hindi Typing",
+    "desc": "English to Hindi translation and typing tool",
+    "emoji": "🌐",
+    "cat": "tools",
+    "url": "https://easyhindityping.com/",
+    "badge": "Tool"
+  },
+  {
+    "title": "Dharani Telangana",
+    "desc": "Telangana Land Records and Registration portal",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://dharani.telangana.gov.in/",
+    "badge": "Telangana"
+  },
+  {
+    "title": "Maa Bhoomi AP",
+    "desc": "Andhra Pradesh Land Records portal",
+    "emoji": "🗺️",
+    "cat": "states",
+    "url": "https://meebhoomi.ap.gov.in/",
+    "badge": "AP"
+  },
+  {
+    "title": "CVL KRA KYC",
+    "desc": "Check your PAN KRA KYC status for Demat/Mutual Funds",
+    "emoji": "📈",
+    "cat": "finance",
+    "url": "https://www.cvlkra.com/",
+    "badge": "Finance"
+  },
+  {
+    "title": "Airtel Payments Bank",
+    "desc": "Retailer login portal for Airtel CSP",
+    "emoji": "📱",
+    "cat": "business",
+    "url": "https://portal.airtelbank.com/",
+    "badge": "B2B"
+  },
+  {
+    "title": "CSC Dak Mitra",
+    "desc": "Book speed post and parcels from CSC center",
+    "emoji": "📮",
+    "cat": "business",
+    "url": "https://dakmitra.csccloud.in/",
+    "badge": "CSC"
+  },
+  {
+    "title": "CSC Tele-Law",
+    "desc": "Provide free legal advice via CSC portal",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "https://www.tele-law.in/",
+    "badge": "CSC"
+  },
+  {
+    "title": "PMGDISHA",
+    "desc": "PM Gramin Digital Saksharta Abhiyan login",
+    "emoji": "💻",
+    "cat": "education",
+    "url": "https://www.pmgdisha.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "Meri Pehchaan",
+    "desc": "National Single Sign-On (NSSO) login portal",
+    "emoji": "🔑",
+    "cat": "identity",
+    "url": "https://meripehchaan.gov.in/",
+    "badge": "Central"
+  },
+  {
+    "title": "National Career Service",
+    "desc": "NCS portal for job seekers and employers",
+    "emoji": "💼",
+    "cat": "all",
+    "url": "https://www.ncs.gov.in/",
+    "badge": "Jobs"
+  },
+  {
+    "title": "NITI Aayog NGO Darpan",
+    "desc": "Register NGO and get Unique ID",
+    "emoji": "🤝",
+    "cat": "business",
+    "url": "https://ngodarpan.gov.in/",
+    "badge": "Business"
+  },
+  {
+    "title": "Parameshwari Tools",
+    "desc": "Image resizer for specific Govt form dimensions",
+    "emoji": "🖼️",
+    "cat": "tools",
+    "url": "https://www.iloveimg.com/",
+    "badge": "Utility"
+  },
+  {
+    "title": "Agneepath Scheme Info",
+    "desc": "Official details of the Agnipath defence scheme",
+    "emoji": "🔥",
+    "cat": "education",
+    "url": "https://mod.gov.in/",
+    "badge": "Defence"
+  },
+  {
+    "title": "IGNOU Re-registration",
+    "desc": "Next year/semester re-registration for IGNOU",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://onlinerr.ignou.ac.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "RTE UP",
+    "desc": "Right to Education UP free private school admission",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "http://rte25.upsdc.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "RTE MP",
+    "desc": "Right to Education MP free admission portal",
+    "emoji": "🎒",
+    "cat": "education",
+    "url": "https://educationportal.mp.gov.in/RTE/",
+    "badge": "MP"
+  },
+  {
+    "title": "RTE Maharashtra",
+    "desc": "RTE 25% admission portal Maharashtra",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://student.maharashtra.gov.in/",
+    "badge": "Maharashtra"
+  },
+  {
+    "title": "MP Tenders",
+    "desc": "Madhya Pradesh Govt E-procurement portal",
+    "emoji": "🏗️",
+    "cat": "business",
+    "url": "https://mptenders.gov.in/",
+    "badge": "MP"
+  },
+  {
+    "title": "UP Tenders",
+    "desc": "Uttar Pradesh Government E-tenders",
+    "emoji": "🏗️",
+    "cat": "business",
+    "url": "https://etender.up.nic.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "E-Courts District",
+    "desc": "District court services, judgments, and case status",
+    "emoji": "⚖️",
+    "cat": "legal",
+    "url": "https://districts.ecourts.gov.in/",
+    "badge": "Legal"
+  },
+  {
+    "title": "UIDAI Bhuvan",
+    "desc": "Find your nearest Aadhaar enrollment center via ISRO map",
+    "emoji": "📍",
+    "cat": "identity",
+    "url": "https://bhuvan.nrsc.gov.in/aadhaar/",
+    "badge": "Utility"
+  },
+  {
+    "title": "SBI E-Mudra",
+    "desc": "Instant online Mudra loan upto 50k from SBI",
+    "emoji": "🪙",
+    "cat": "finance",
+    "url": "https://emudra.sbi.co.in/",
+    "badge": "Banking"
+  },
+  {
+    "title": "HDFC InstaAccount",
+    "desc": "Open HDFC bank account online via Video KYC",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://vkyc.hdfcbank.com/",
+    "badge": "Banking"
+  },
+  {
+    "title": "ICICI Insta Save",
+    "desc": "Open ICICI savings account instantly",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://buy.icicibank.com/",
+    "badge": "Banking"
+  },
+  {
+    "title": "Kotak 811",
+    "desc": "Zero balance savings account online opening",
+    "emoji": "🏦",
+    "cat": "finance",
+    "url": "https://www.kotak.com/811/",
+    "badge": "Banking"
+  },
+  {
+    "title": "Income Tax Calculator",
+    "desc": "Calculate Old vs New tax regime easily",
+    "emoji": "🧮",
+    "cat": "tax",
+    "url": "https://incometaxindia.gov.in/Pages/tools/income-tax-calculator.aspx",
+    "badge": "Tool"
+  },
+  {
+    "title": "Age Calculator",
+    "desc": "Calculate exact age for govt job applications",
+    "emoji": "⏳",
+    "cat": "tools",
+    "url": "https://www.calculator.net/age-calculator.html",
+    "badge": "Tool"
+  },
+  {
+    "title": "PDF Candy",
+    "desc": "Alternative tool for PDF editing and conversions",
+    "emoji": "🍬",
+    "cat": "tools",
+    "url": "https://pdfcandy.com/",
+    "badge": "Utility"
+  },
+  {
+    "title": "Sejda PDF",
+    "desc": "Advanced online PDF editor for filling forms",
+    "emoji": "🖋️",
+    "cat": "tools",
+    "url": "https://www.sejda.com/",
+    "badge": "Utility"
+  },
+  {
+    "title": "Canva",
+    "desc": "Create resumes, banners, and passport photo sheets",
+    "emoji": "🎨",
+    "cat": "tools",
+    "url": "https://www.canva.com/",
+    "badge": "Utility"
+  },
+  {
+    "title": "Rojgar Samachar",
+    "desc": "Official Employment News of India portal",
+    "emoji": "📰",
+    "cat": "all",
+    "url": "http://employmentnews.gov.in/",
+    "badge": "Jobs"
+  },
+  {
+    "title": "NTA (Swayam)",
+    "desc": "NTA portal for Swayam exams and results",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://swayam.nta.ac.in/",
+    "badge": "Exams"
+  },
+  {
+    "title": "JNU Entrance",
+    "desc": "Jawaharlal Nehru University admission portal",
+    "emoji": "🏛️",
+    "cat": "education",
+    "url": "https://jnuee.jnu.ac.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "AMU Controller of Exams",
+    "desc": "Aligarh Muslim University admissions and notices",
+    "emoji": "🏫",
+    "cat": "education",
+    "url": "https://www.amucontrollerexams.com/",
+    "badge": "Education"
+  },
+  {
+    "title": "Jamia Millia Islamia",
+    "desc": "JMI entrance exams and admission portal",
+    "emoji": "📚",
+    "cat": "education",
+    "url": "https://jmicoe.in/",
+    "badge": "Education"
+  },
+  {
+    "title": "Chandigarh E-District",
+    "desc": "Citizen services for UT Chandigarh",
+    "emoji": "🌐",
+    "cat": "states",
+    "url": "http://chdservices.gov.in/",
+    "badge": "Chandigarh"
+  },
+  {
+    "title": "Puducherry E-District",
+    "desc": "Puducherry state portal for online certificates",
+    "emoji": "📜",
+    "cat": "states",
+    "url": "https://edistrict.py.gov.in/",
+    "badge": "Puducherry"
+  },
+  {
+    "title": "Andaman E-Services",
+    "desc": "Andaman & Nicobar Islands citizen portal",
+    "emoji": "🏝️",
+    "cat": "states",
+    "url": "https://eservices.andaman.gov.in/",
+    "badge": "Andaman"
+  },
+  {
+    "title": "Ladakh E-Services",
+    "desc": "UT of Ladakh official digital services",
+    "emoji": "🏔️",
+    "cat": "states",
+    "url": "https://ladakh.gov.in/",
+    "badge": "Ladakh"
+  },
+  {
+    "title": "E-Aadhaar Download",
+    "desc": "Direct link to download masked/regular Aadhaar",
+    "emoji": "📥",
+    "cat": "identity",
+    "url": "https://eaadhaar.uidai.gov.in/",
+    "badge": "Official"
+  },
+  {
+    "title": "Aadhaar Update Status",
+    "desc": "Track your demographic/biometric Aadhaar update",
+    "emoji": "⏳",
+    "cat": "identity",
+    "url": "https://myaadhaar.uidai.gov.in/CheckAadhaarStatus",
+    "badge": "Official"
+  },
+  {
+    "title": "Voter List Search",
+    "desc": "Search your name in the Electoral Roll (EPIC)",
+    "emoji": "🔍",
+    "cat": "identity",
+    "url": "https://electoralsearch.eci.gov.in/",
+    "badge": "Official"
+  },
+  {
+    "title": "UAN Member Passbook",
+    "desc": "Check your EPF balance and download passbook",
+    "emoji": "📖",
+    "cat": "finance",
+    "url": "https://passbook.epfindia.gov.in/",
+    "badge": "Finance"
+  },
+  {
+    "title": "EPFO Grievance (EPFiGMS)",
+    "desc": "Register complaint regarding PF withdrawal/transfer",
+    "emoji": "📝",
+    "cat": "finance",
+    "url": "https://epfigms.gov.in/",
+    "badge": "Grievance"
+  },
+  {
+    "title": "PAN Aadhaar Link Status",
+    "desc": "Check if your PAN is linked to Aadhaar",
+    "emoji": "🔗",
+    "cat": "tax",
+    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/link-aadhaar-status",
+    "badge": "Tax"
+  },
+  {
+    "title": "ITR Refund Status",
+    "desc": "Check Income Tax Return refund status online",
+    "emoji": "💸",
+    "cat": "tax",
+    "url": "https://tin.tin.nsdl.com/oltas/refund-status-pan.html",
+    "badge": "Tax"
+  },
+  {
+    "title": "PM Kisan KYC",
+    "desc": "Direct link for PM Kisan e-KYC via OTP/Biometric",
+    "emoji": "🌾",
+    "cat": "finance",
+    "url": "https://exlink.pmkisan.gov.in/aadharekyc.aspx",
+    "badge": "Scheme"
+  },
+  {
+    "title": "Ayushman Hospital Search",
+    "desc": "Find empanelled hospitals for PMJAY treatment",
+    "emoji": "🏥",
+    "cat": "health",
+    "url": "https://hospitals.pmjay.gov.in/",
+    "badge": "Health"
+  },
+  {
+    "title": "Parivahan E-Challan Status",
+    "desc": "Check vehicle challan status nationwide",
+    "emoji": "🚨",
+    "cat": "transport",
+    "url": "https://echallan.parivahan.gov.in/index/accused-challan",
+    "badge": "Transport"
+  },
+  {
+    "title": "Passport Status Tracking",
+    "desc": "Track your passport application dispatch status",
+    "emoji": "✈️",
+    "cat": "identity",
+    "url": "https://portal2.passportindia.gov.in/AppOnlineProject/statusTracker/trackStatusInpNew",
+    "badge": "Official"
+  },
+  {
+    "title": "RTI Status",
+    "desc": "Track your Right to Information application status",
+    "emoji": "📄",
+    "cat": "legal",
+    "url": "https://rtionline.gov.in/request/status.php",
+    "badge": "Legal"
+  },
+  {
+    "title": "UPSSSC",
+    "desc": "UP Subordinate Services Selection Commission",
+    "emoji": "🏢",
+    "cat": "states",
+    "url": "http://upsssc.gov.in/",
+    "badge": "UP"
+  },
+  {
+    "title": "MPBSE",
+    "desc": "Madhya Pradesh Board of Secondary Education",
+    "emoji": "🎓",
+    "cat": "education",
+    "url": "https://mpbse.nic.in/",
+    "badge": "MP"
+  },
+  {
+      "title": "RBSE",
+      "desc": "Board of Secondary Education Rajasthan",
+      "emoji": "🎓",
+      "cat": "education",
+      "url": "https://rajeduboard.rajasthan.gov.in/",
+      "badge": "Rajasthan"
+    }
+  ]
+}
+
